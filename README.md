@@ -1,5 +1,7 @@
 # Sagittarius Sentinel
 
+[Tagged release: v0.1-router-preview](https://github.com/anchit77702/sagittarius-sentinel/releases/tag/v0.1-router-preview) — Download the standalone Java router source preview, not a full Android or Windows agent.
+
 A local-first, voice-oriented personal assistant prototype for Android and Windows, built around resource-efficient specialist selection.
 
 > **Public code preview:** this repository contains the actual Android project's deterministic routing component and a standalone Java demonstration. It is not the full mobile app, Windows client or a public installer. The private preview currently requires a notification tap to continue after a background wake.
