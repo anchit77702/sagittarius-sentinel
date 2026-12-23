@@ -1,0 +1,14 @@
+out/
+*.class
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.apk
+*.gguf
+*.litert
+*.wav
+*.mp3
